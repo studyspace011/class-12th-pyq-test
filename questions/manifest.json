@@ -70,6 +70,8 @@
     "political-science/pyq/2023.json",
     "political-science/pyq/2024.json",
     "political-science/pyq/2025.json",
-    "political-science/pyq/2026.json"
+    "political-science/pyq/2026.json",
+    "political-science/mock/political-science-mock-test-set-a.json",
+    "political-science/mock/political-science-mock-test-set-b.json"
   ]
 }
