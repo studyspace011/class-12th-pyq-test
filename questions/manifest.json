@@ -26,8 +26,6 @@
     "geography/pyq/2024.json",
     "geography/pyq/2025.json",
     "geography/pyq/2026.json",
-    "geography/mock/mock-01.json",
-    "geography/mock/mock-02.json",
     "hindi/pyq/2015.json",
     "hindi/pyq/2016.json",
     "hindi/pyq/2017.json",
@@ -40,8 +38,6 @@
     "hindi/pyq/2024.json",
     "hindi/pyq/2025.json",
     "hindi/pyq/2026.json",
-    "hindi/mock/mock-01.json",
-    "hindi/mock/mock-01.json",
     "english/pyq/2018.json",
     "english/pyq/2019.json",
     "english/pyq/2020.json",
@@ -51,8 +47,6 @@
     "english/pyq/2024.json",
     "english/pyq/2025.json",
     "english/pyq/2026.json",
-    "english/mock/mock-01.json",
-    "english/mock/mock-02.json",
     "home-science/pyq/2015.json",
     "home-science/pyq/2016.json",
     "home-science/pyq/2017.json",
@@ -65,8 +59,6 @@
     "home-science/pyq/2024.json",
     "home-science/pyq/2025.json",
     "home-science/pyq/2026.json",
-    "home-science/mock/mock-01.json",
-    "home-science/mock/mock-02.json",
     "political-science/pyq/2015.json",
     "political-science/pyq/2016.json",
     "political-science/pyq/2017.json",
@@ -78,8 +70,6 @@
     "political-science/pyq/2023.json",
     "political-science/pyq/2024.json",
     "political-science/pyq/2025.json",
-    "political-science/pyq/2026.json",
-    "political-science/mock/mock-01.json",
-    "political-science/mock/mock-02.json"
+    "political-science/pyq/2026.json"
   ]
 }
